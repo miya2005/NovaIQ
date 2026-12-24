@@ -1,0 +1,113 @@
+version: 2
+
+models:
+
+  - name: customer_sales_performance
+    description: "Customer-level sales performance and revenue metrics."
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique
+
+      - name: customer_name
+        tests:
+          - not_null
+
+      - name: total_orders
+        tests:
+          - not_null
+
+      - name: total_revenue
+        tests:
+          - not_null
+
+
+  - name: product_sales_performance
+    description: "Product-level sales performance, quantity and revenue metrics."
+    columns:
+      - name: product_id
+        tests:
+          - not_null
+          - unique
+
+      - name: product_name
+        tests:
+          - not_null
+
+      - name: total_orders
+        tests:
+          - not_null
+
+      - name: total_quantity
+        tests:
+          - not_null
+
+      - name: total_revenue
+        tests:
+          - not_null
+
+      - name: average_unit_price
+        tests:
+          - not_null
+
+
+  - name: sales_kpi
+    description: "Overall NovaIQ sales KPIs."
+    columns:
+      - name: total_orders
+        tests:
+          - not_null
+
+      - name: total_customers
+        tests:
+          - not_null
+
+      - name: total_products
+        tests:
+          - not_null
+
+      - name: total_quantity
+        tests:
+          - not_null
+
+      - name: total_revenue
+        tests:
+          - not_null
+
+      - name: average_order_value
+        tests:
+          - not_null
+
+
+  - name: monthly_sales_performance
+    description: "Monthly sales performance and revenue trends."
+    columns:
+      - name: sales_month
+        tests:
+          - not_null
+          - unique
+
+      - name: total_orders
+        tests:
+          - not_null
+
+      - name: total_customers
+        tests:
+          - not_null
+
+      - name: total_products
+        tests:
+          - not_null
+
+      - name: total_quantity
+        tests:
+          - not_null
+
+      - name: total_revenue
+        tests:
+          - not_null
+
+      - name: average_order_value
+        tests:
+          - not_null
