@@ -1,0 +1,16 @@
+services:
+  novaiq:
+    build: .
+    container_name: novaiq-pipeline
+    env_file:
+      - .env
+    environment:
+      DB_HOST: host.docker.internal
+      DB_PORT: ${DB_PORT:-5432}
+      DB_NAME: ${DB_NAME:-novaiq}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DBT_PROFILES_DIR: /app/docker/dbt
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: "no"

@@ -1,0 +1,8 @@
+prefect==3.9.8
+dbt-postgres==1.11.0
+pandas==3.1.2
+scikit-learn
+psycopg2-binary==2.9.13
+python-dotenv
+
+google-genai==3.12.0
