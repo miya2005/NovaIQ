@@ -1,41 +1,50 @@
-﻿# NovaIQ
+# NovaIQ
+
 AI-Powered Data Intelligence Platform
 
 ## Overview
-NovaIQ is an end-to-end data analytics and intelligence project built around an e-commerce business use case.
-
-It processes order data, validates data quality, stores analytical data, and generates business performance insights.
-
-## Demo Business
-NovaCart - E-commerce Business
+NovaIQ is an end-to-end data engineering, analytics and AI-powered business intelligence project for an e-commerce use case.
 
 ## Technology Stack
-- Python
-- SQL
-- PostgreSQL
-- Apache Kafka
-- PySpark
-- dbt
-- Power BI
+- Python, SQL, PostgreSQL
+- Apache Kafka, PySpark, Parquet
+- dbt, Prefect
+- Scikit-learn, Google Gemini API
+- Streamlit, Power BI
+- Docker, Docker Compose
 
 ## Implemented Features
-- Python-based ETL pipeline
-- PostgreSQL analytics database
-- Data transformation and validation
-- dbt models and automated tests
-- Kafka order streaming
-- PySpark stream processing
-- Parquet data storage
-- Duplicate and null-value validation
-- Power BI sales intelligence dashboard
+- Python ETL and data validation
+- Kafka order streaming and PySpark processing
+- Parquet storage and deduplication
+- dbt models and 26 automated tests
+- Isolation Forest anomaly detection
+- Prefect pipeline orchestration
+- Gemini AI business insights
+- Streamlit and Power BI dashboards
+- Docker pipeline execution
 
 ## Validation Results
 - 20 unique orders
-- Revenue: 61,759
-- Duplicate records in clean output: 0
-- Null values in clean output: 0
-- dbt tests: 26 passed
+- Revenue: INR 61,759
+- Units sold: 41
+- Duplicate records after cleaning: 0
+- Null values after cleaning: 0
+- dbt tests passed: 26
 
+## Run Dashboard
+``powershell
+python -m streamlit run .\src\dashboard.py --server.port 8501
+``n
+## Run Docker Pipeline
+``powershell
+docker compose build novaiq
+docker compose run --rm novaiq
+``n
 ## Project Status
-Core data pipeline and analytics components implemented.
-Additional integrations and deployment work remain in progress.
+Core pipeline, analytics, AI integration and Docker execution tested locally. Public deployment pending.
+
+## Author
+M. Sowmiya
+
+GitHub: https://github.com/miya2005
