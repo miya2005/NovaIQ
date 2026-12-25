@@ -9,13 +9,22 @@ from gemini_assistant import generate_business_response
 
 load_dotenv()
 
+# Load Streamlit Cloud Secrets
+try:
+    for key in ["DB_HOST", "DB_PORT", "DB_NAME",
+                "DB_USER", "DB_PASSWORD",
+                "DB_SSLMODE", "GEMINI_API_KEY"]:
+        if key in st.secrets:
+            os.environ[key] = str(st.secrets[key])
+except Exception:
+    pass
+
 st.set_page_config(
     page_title="NovaIQ Analytics",
     page_icon="N",
     layout="wide",
     initial_sidebar_state="expanded"
 )
-
 # ============================================================
 # PROFESSIONAL UI
 # ============================================================
@@ -118,7 +127,11 @@ def get_connection():
         port=os.getenv("DB_PORT"),
         database=os.getenv("DB_NAME"),
         user=os.getenv("DB_USER"),
-        password=os.getenv("DB_PASSWORD")
+        password=os.getenv("DB_PASSWORD"),
+        sslmode=os.getenv(
+            "DB_SSLMODE",
+            "require" if os.getenv("DB_HOST", "").endswith(".neon.tech") else "prefer"
+        )
     )
 
 

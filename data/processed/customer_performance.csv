@@ -1,0 +1,11 @@
+customer_id,customer_name,customer_city,customer_state,total_orders,units_purchased,total_revenue,total_profit,profit_margin
+6,Meena Devi,Mumbai,Maharashtra,2,6,10394.0,4474.0,43.04406388300943
+1,Arun Kumar,Chennai,Tamil Nadu,2,4,8596.0,3696.0,42.99674267100978
+9,Sanjay Kumar,Trichy,Tamil Nadu,2,6,7494.0,3534.0,47.157726180944756
+2,Priya Sharma,Coimbatore,Tamil Nadu,2,2,6498.0,2598.0,39.981532779316716
+4,Divya Raj,Madurai,Tamil Nadu,2,6,6494.0,2994.0,46.10409608869726
+8,Nisha Patel,Pune,Maharashtra,2,4,5796.0,2756.0,47.550034506556244
+5,Karthik S,Hyderabad,Telangana,2,3,5097.0,2297.0,45.065724936237004
+3,Rahul Verma,Bengaluru,Karnataka,2,5,4995.0,2335.0,46.74674674674675
+7,Vijay Anand,Salem,Tamil Nadu,2,2,3698.0,1748.0,47.268793942671714
+10,Anitha R,Bengaluru,Karnataka,2,3,2697.0,1337.0,49.573600296625884

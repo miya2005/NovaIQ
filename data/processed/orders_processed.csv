@@ -1,0 +1,21 @@
+order_id,order_date,quantity,order_status,revenue,cost,profit,customer_id,customer_name,customer_city,customer_state,product_id,product_name,category,unit_price,cost_price,calculated_profit,profit_difference,profit_margin
+1,2026-04-01,2,Delivered,4998.0,3000.0,1998.0,1,Arun Kumar,Chennai,Tamil Nadu,1,Wireless Earbuds,Electronics,2499.0,1500.0,1998.0,0.0,39.97599039615846
+2,2026-04-01,1,Delivered,3999.0,2400.0,1599.0,2,Priya Sharma,Coimbatore,Tamil Nadu,2,Smart Watch,Electronics,3999.0,2400.0,1599.0,0.0,39.98499624906226
+3,2026-04-02,3,Shipped,2397.0,1260.0,1137.0,3,Rahul Verma,Bengaluru,Karnataka,3,Cotton T-Shirt,Fashion,799.0,420.0,1137.0,0.0,47.43429286608261
+4,2026-04-02,1,Delivered,2499.0,1400.0,1099.0,4,Divya Raj,Madurai,Tamil Nadu,4,Running Shoes,Footwear,2499.0,1400.0,1099.0,0.0,43.977591036414566
+5,2026-04-03,2,Processing,2598.0,1400.0,1198.0,5,Karthik S,Hyderabad,Telangana,5,Backpack,Accessories,1299.0,700.0,1198.0,0.0,46.11239414934565
+6,2026-04-04,4,Delivered,2396.0,1120.0,1276.0,6,Meena Devi,Mumbai,Maharashtra,6,Water Bottle,Home & Kitchen,599.0,280.0,1276.0,0.0,53.255425709515855
+7,2026-04-04,1,Cancelled,1799.0,950.0,849.0,7,Vijay Anand,Salem,Tamil Nadu,7,Bluetooth Speaker,Electronics,1799.0,950.0,849.0,0.0,47.19288493607559
+8,2026-04-05,2,Delivered,3798.0,2000.0,1798.0,8,Nisha Patel,Pune,Maharashtra,8,Jeans,Fashion,1899.0,1000.0,1798.0,0.0,47.3407056345445
+9,2026-04-06,3,Shipped,2997.0,1560.0,1437.0,9,Sanjay Kumar,Trichy,Tamil Nadu,9,Casual Sandals,Footwear,999.0,520.0,1437.0,0.0,47.94794794794795
+10,2026-04-07,1,Delivered,1499.0,800.0,699.0,10,Anitha R,Bengaluru,Karnataka,10,Laptop Bag,Accessories,1499.0,800.0,699.0,0.0,46.63108739159439
+11,2026-04-08,2,Delivered,3598.0,1900.0,1698.0,1,Arun Kumar,Chennai,Tamil Nadu,7,Bluetooth Speaker,Electronics,1799.0,950.0,1698.0,0.0,47.19288493607559
+12,2026-04-09,1,Returned,2499.0,1500.0,999.0,2,Priya Sharma,Coimbatore,Tamil Nadu,1,Wireless Earbuds,Electronics,2499.0,1500.0,999.0,0.0,39.97599039615846
+13,2026-04-10,2,Delivered,2598.0,1400.0,1198.0,3,Rahul Verma,Bengaluru,Karnataka,5,Backpack,Accessories,1299.0,700.0,1198.0,0.0,46.11239414934565
+14,2026-04-11,5,Delivered,3995.0,2100.0,1895.0,4,Divya Raj,Madurai,Tamil Nadu,3,Cotton T-Shirt,Fashion,799.0,420.0,1895.0,0.0,47.43429286608261
+15,2026-04-12,1,Processing,2499.0,1400.0,1099.0,5,Karthik S,Hyderabad,Telangana,4,Running Shoes,Footwear,2499.0,1400.0,1099.0,0.0,43.977591036414566
+16,2026-04-13,2,Delivered,7998.0,4800.0,3198.0,6,Meena Devi,Mumbai,Maharashtra,2,Smart Watch,Electronics,3999.0,2400.0,3198.0,0.0,39.98499624906226
+17,2026-04-14,1,Cancelled,1899.0,1000.0,899.0,7,Vijay Anand,Salem,Tamil Nadu,8,Jeans,Fashion,1899.0,1000.0,899.0,0.0,47.3407056345445
+18,2026-04-15,2,Delivered,1998.0,1040.0,958.0,8,Nisha Patel,Pune,Maharashtra,9,Casual Sandals,Footwear,999.0,520.0,958.0,0.0,47.94794794794795
+19,2026-04-16,3,Shipped,4497.0,2400.0,2097.0,9,Sanjay Kumar,Trichy,Tamil Nadu,10,Laptop Bag,Accessories,1499.0,800.0,2097.0,0.0,46.63108739159439
+20,2026-04-17,2,Delivered,1198.0,560.0,638.0,10,Anitha R,Bengaluru,Karnataka,6,Water Bottle,Home & Kitchen,599.0,280.0,638.0,0.0,53.255425709515855

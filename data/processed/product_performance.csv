@@ -1,0 +1,11 @@
+product_id,product_name,category,units_sold,revenue,cost,profit,profit_margin
+2,Smart Watch,Electronics,3,11997.0,7200.0,4797.0,39.98499624906226
+1,Wireless Earbuds,Electronics,3,7497.0,4500.0,2997.0,39.97599039615846
+3,Cotton T-Shirt,Fashion,8,6392.0,3360.0,3032.0,47.43429286608261
+10,Laptop Bag,Accessories,4,5996.0,3200.0,2796.0,46.63108739159439
+8,Jeans,Fashion,3,5697.0,3000.0,2697.0,47.3407056345445
+7,Bluetooth Speaker,Electronics,3,5397.0,2850.0,2547.0,47.19288493607559
+5,Backpack,Accessories,4,5196.0,2800.0,2396.0,46.11239414934565
+4,Running Shoes,Footwear,2,4998.0,2800.0,2198.0,43.977591036414566
+9,Casual Sandals,Footwear,5,4995.0,2600.0,2395.0,47.94794794794795
+6,Water Bottle,Home & Kitchen,6,3594.0,1680.0,1914.0,53.255425709515855

@@ -1,0 +1,13 @@
+inventory_id,product_id,warehouse_name,stock_quantity,reorder_level,last_restock_date,updated_at
+1,1,Chennai Warehouse,18,20,2026-04-10,2026-09-26 12:05:47.533745
+2,2,Coimbatore Warehouse,45,15,2026-04-12,2026-09-26 12:05:47.533745
+3,3,Bengaluru Warehouse,12,25,2026-04-08,2026-09-26 12:05:47.533745
+4,4,Hyderabad Warehouse,30,20,2026-04-13,2026-09-26 12:05:47.533745
+5,5,Mumbai Warehouse,8,15,2026-04-09,2026-09-26 12:05:47.533745
+6,6,Chennai Warehouse,65,30,2026-04-14,2026-09-26 12:05:47.533745
+7,7,Coimbatore Warehouse,10,20,2026-04-11,2026-09-26 12:05:47.533745
+8,8,Bengaluru Warehouse,22,20,2026-04-12,2026-09-26 12:05:47.533745
+9,9,Hyderabad Warehouse,7,15,2026-04-10,2026-09-26 12:05:47.533745
+10,10,Mumbai Warehouse,40,20,2026-04-13,2026-09-26 12:05:47.533745
+11,1,Bengaluru Warehouse,25,20,2026-04-15,2026-09-26 12:05:47.533745
+12,2,Chennai Warehouse,14,15,2026-04-15,2026-09-26 12:05:47.533745

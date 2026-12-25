@@ -44,3 +44,14 @@ test_setup . py
 # Runtime logs
 *.log
 *.log.*
+
+backups/
+!data/
+!data/processed/
+!data/processed/orders_processed.csv
+!data/processed/daily_sales.csv
+!data/processed/product_performance.csv
+!data/processed/customer_performance.csv
+!data/processed/category_performance.csv
+!data/processed/inventory_clean.csv
+!data/processed/deliveries_clean.csv
