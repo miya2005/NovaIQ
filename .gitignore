@@ -55,3 +55,31 @@ backups/
 !data/processed/category_performance.csv
 !data/processed/inventory_clean.csv
 !data/processed/deliveries_clean.csv
+# Temporary agent folders
+.agents/
+.claude/
+
+# Generated runtime data
+data/checkpoints/
+data/kafka_checkpoint/
+data/kafka_parquet/
+data/kafka_pyspark_deduplicated/
+data/kafka_pyspark_processed/
+data/kafka_pyspark_processed_final/
+data/kafka_pyspark_processed_recovery/
+data/pyspark_processed/
+# Temporary development scripts
+add_quality_monitor.py
+check_*.py
+fix_*.py
+repair_*.py
+replace_*.py
+update_*.py
+upgrade_*.py
+gemini_business_insights.txt
+
+# Temporary source verification scripts
+src/anomaly_detector.py
+src/check_*.py
+src/test_setup.py
+src/verify_*.py
