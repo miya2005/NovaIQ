@@ -120,7 +120,7 @@ st.markdown("""
 # DATABASE CONNECTION
 # ============================================================
 
-@st.cache_resource
+
 def get_connection():
     return psycopg2.connect(
         host=os.getenv("DB_HOST"),
