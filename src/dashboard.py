@@ -128,18 +128,24 @@ def get_connection():
         database=os.getenv("DB_NAME"),
         user=os.getenv("DB_USER"),
         password=os.getenv("DB_PASSWORD"),
-        sslmode=os.getenv(
-            "DB_SSLMODE",
-            "require" if os.getenv("DB_HOST", "").endswith(".neon.tech") else "prefer"
-        )
+        sslmode=os.getenv("DB_SSLMODE", "require"),
+        connect_timeout=15,
+        keepalives=1,
+        keepalives_idle=30,
+        keepalives_interval=10,
+        keepalives_count=5
     )
 
 
 @st.cache_data(ttl=60)
 def run_query(query):
-    conn = get_connection()
-    return pd.read_sql_query(query, conn)
-
+    conn = None
+    try:
+        conn = get_connection()
+        return pd.read_sql_query(query, conn)
+    finally:
+        if conn is not None:
+            conn.close()
 
 # ============================================================
 # PAGE HEADER
